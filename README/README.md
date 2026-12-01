@@ -61,13 +61,13 @@ O projeto utiliza metodologias ágeis, como:
 
 Os documentos abaixo apresentam as especificações, funcionalidades e orientações do SOS Hospitalar.
 
-- [Documentação Geral](docs.md)
-- [Manual do Usuário](manual-usuario.md)
-- [Manual Técnico e Manutenção](manual-tecnico.md)
+- [Documentação Geral](documentação/docs.md)
+- [Manual do Usuário](manuais/manual-usuario.md)
+- [Manual Técnico e Manutenção](manuais/manual-tecnico.md)
 - [Pitch do Projeto](pitch/Pitch.md)
 - [Canvas do Projeto](pitch/Canvas.md)
-- [Protótipo Navegável](prototipo.md)
-- [Relatório de Testes](relatorio-testes.md)
+- [Protótipo Navegável](protótipo/prototipo.md)
+- [Relatório de Testes](testes/relatorio-testes.md)
 
 Equipe
 
