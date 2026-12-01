@@ -57,15 +57,16 @@ O projeto utiliza metodologias ágeis, como:
 * Planejamento integrado.
 * Reuniões de alinhamento e retrospectivas.
 
-Documentação
+## Documentação do Projeto
 
-* Documentação técnica: docs/
-* Manual do usuário: manual-usuario/
-* Manual técnico: manual-tecnico/
-* Apresentação e Canvas: pitch-canvas/
-* Protótipo navegável: prototipo/
-* Relatórios: relatorio-testes/
+Os documentos abaixo apresentam as especificações, funcionalidades e orientações do SOS Hospitalar.
 
+- [Documentação Geral](docs.md)
+- [Manual do Usuário](manual-usuario.md)
+- [Manual Técnico e Manutenção](manual-tecnico.md)
+- [Pitch e Canvas](pitch-canvas.md)
+- [Protótipo Navegável](prototipo.md)
+- [Relatório de Testes](relatorio-testes.md)
 
 Equipe
 
