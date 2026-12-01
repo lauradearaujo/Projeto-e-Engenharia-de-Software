@@ -10,7 +10,7 @@ O protótipo também serve como referência para o desenvolvimento futuro do sis
 
 Acesso ao protótipo
 
-Link: [INSERIR LINK DO PROTÓTIPO AQUI]
+Link: [https://clin-flow-triage-copy-e039957e.base44.app/login]
 
 Observação
 
