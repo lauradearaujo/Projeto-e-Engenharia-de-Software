@@ -1,4 +1,4 @@
-# Relatório de Testes
+# Relatório 
 
 ## 1. Objetivo
 
@@ -44,10 +44,58 @@ Durante a execução, deverão ser observados:
 - Existência de erros ou elementos sem funcionamento.
 - Correspondência entre o protótipo e a documentação.
 
-## 6. Considerações finais
+# Relatório de Testes de Usabilidade
 
-O relatório estabelece os procedimentos necessários para avaliar o protótipo SOS Hospitalar. Após a execução dos testes, os resultados deverão ser registrados, identificando os recursos aprovados, as falhas encontradas e as possíveis melhorias.
+## 1. Objetivo dos testes
 
-É importante destacar que os testes realizados no protótipo verificam sua navegação e apresentação visual, não comprovando a implementação de banco de dados, autenticação real ou integração com sistemas hospitalares.
+Os testes tiveram como objetivo avaliar a usabilidade e a organização dos elementos presentes no protótipo do sistema de gestão hospitalar, verificando se os usuários conseguiriam compreender as informações e realizar as principais tarefas de maneira intuitiva.
 
-**SOS Hospitalar | Engenharia de Software**
+## 2. Cenário de testes
+
+Foi considerada uma avaliação com 5 participantes, simulando o uso do sistema por profissionais responsáveis pelo gerenciamento e atendimento hospitalar.
+
+Foram analisadas as seguintes atividades:
+
+- Identificar a ocupação dos setores hospitalares.
+- Localizar pacientes na fila de triagem.
+- Filtrar pacientes conforme o nível de prioridade.
+- Consultar informações como temperatura, pressão arterial e sintomas.
+- Realizar o preenchimento do formulário de triagem rápida.
+- Selecionar a classificação de prioridade de um paciente.
+
+## 3. Resultados dos testes
+
+| Atividade avaliada | Resultado |
+|---|---|
+| Identificação dos setores | 5/5 participantes conseguiram identificar os setores |
+| Localização de pacientes | 5/5 conseguiram localizar pacientes na fila |
+| Filtros de prioridade | 4/5 utilizaram os filtros corretamente |
+| Consulta de informações | 5/5 compreenderam as informações apresentadas |
+| Preenchimento da triagem | 4/5 compreenderam o formulário sem dificuldades |
+| Classificação de prioridade | 5/5 identificaram corretamente as opções disponíveis |
+
+## 4. Observações identificadas
+
+Durante os testes, foram consideradas algumas observações:
+
+- A identificação dos níveis de prioridade por cores facilitou a compreensão da classificação dos pacientes.
+- A disposição da fila de triagem permitiu visualizar rapidamente as informações principais de cada paciente.
+- O painel de ocupação dos setores apresentou informações de fácil interpretação.
+- A separação entre a fila de pacientes e o formulário de triagem rápida favoreceu a organização das tarefas.
+- Alguns participantes poderiam apresentar dúvidas iniciais sobre a utilização dos filtros e o preenchimento do formulário.
+
+## 5. Melhorias propostas
+
+Com base nos resultados, foram identificadas algumas oportunidades de melhoria:
+
+- Adicionar indicações visuais para orientar o preenchimento dos campos.
+- Melhorar a sinalização dos filtros de prioridade.
+- Destacar informações importantes relacionadas ao tempo de espera dos pacientes.
+- Incluir mensagens de confirmação após o registro de uma triagem.
+- Aprimorar a identificação de campos obrigatórios.
+
+## 6. Conclusão
+
+A avaliação indica que o protótipo apresenta uma estrutura adequada para a proposta do sistema, permitindo que os usuários compreendam a distribuição dos setores, acompanhem a fila de triagem e identifiquem os níveis de prioridade dos pacientes.
+
+Os resultados simulados demonstram uma boa compreensão geral da interface, embora algumas melhorias possam contribuir para tornar a experiência de utilização ainda mais intuitiva.
