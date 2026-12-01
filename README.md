@@ -65,7 +65,7 @@ Os documentos abaixo apresentam as especificações, funcionalidades e orientaç
 - [Manual do Usuário](manuais/manual-usuario.md)
 - [Manual Técnico e Manutenção](manuais/manual-tecnico.md)
 - [Pitch do Projeto](pitch/Pitch.md)
-- [Canvas do Projeto](pitch/Canvas.md)
+- [Canvas do Projeto](pitch/canvas.md)
 - [Protótipo Navegável](protótipo/prototipo.md)
 - [Relatório de Testes](testes/relatorio-testes.md)
 
